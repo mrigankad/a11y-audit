@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    .card:hover { transition: transform 300ms; }
+    button, a { outline: none; }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <img src="logo.png">
+    <div class="nav">
+      <a href="/orders"><img src="cart.svg"></a>
+      <a href="/help" role="menuitem">  </a>
+      <button></button>
+    </div>
+  </div>
+
+  <h1>Tracking</h1>
+  <h4>Track an order</h4>
+  <marquee>Free delivery this week</marquee>
+
+  <form>
+    <label>Name</label>
+    <input type="text" id="name">
+    <input type="email" id="email" aria-labelledby="missing-label">
+    <select id="size"><option>S</option></select>
+    <textarea></textarea>
+  </form>
+
+  <div onclick="openMenu()">Open menu</div>
+  <span role="banner" onclick="save()">Save</span>
+  <button tabindex="3" style="width: 12px; height: 12px;" aria-hidden="true">Close</button>
+  <p style="color: #777777; background-color: #ffffff; font-size: 16px;">Ships in two days.</p>
+  <p style="color: #ffffff; background-color: #f2f2f2;">Low contrast banner.</p>
+  <video src="promo.mp4" autoplay></video>
+  <div id="dup">one</div>
+  <div id="dup">two</div>
+  <table><tr><td>Plan</td><td>Basic</td></tr></table>
+</body>
+</html>

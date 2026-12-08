@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order status: Example Store</title>
+  <style>
+    a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid #1d4ed8; outline-offset: 2px; }
+    .card { transition: box-shadow 200ms ease; }
+    @media (prefers-reduced-motion: reduce) { .card { transition: none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="/" class="brand">Example Store</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="/orders">Orders</a></li>
+        <li><a href="/returns">Returns</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Order status</h1>
+
+    <img src="parcel.svg" alt="Parcel with a tick, delivered">
+
+    <section aria-labelledby="track-heading">
+      <h2 id="track-heading">Track an order</h2>
+      <form action="/track" method="get">
+        <label for="order-id">Order number</label>
+        <input id="order-id" name="order" type="text" autocomplete="off">
+        <label>
+          Email address
+          <input name="email" type="email" autocomplete="email">
+        </label>
+        <button type="submit">Check status</button>
+      </form>
+    </section>
+
+    <h2>Recent orders</h2>
+    <table>
+      <caption>Last three orders</caption>
+      <tr><th scope="col">Order</th><th scope="col">Status</th></tr>
+      <tr><td>1042</td><td>Delivered</td></tr>
+    </table>
+
+    <p>
+      <span style="color: #595959; background-color: #ffffff; font-size: 16px;">Estimated delivery is two working days.</span>
+      <span style="color: #1d4ed8; background-color: #ffffff; font-size: 24px;">Free returns.</span>
+    </p>
+
+    <a href="/help" aria-label="Help with orders"><img src="help.svg" alt=""></a>
+    <button type="button" style="width: 32px; height: 32px;" aria-label="Close banner">x</button>
+  </main>
+
+  <footer>
+    <p>Contact support at the link in the header.</p>
+  </footer>
+</body>
+</html>
